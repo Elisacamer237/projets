@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>pro</title>
+      <link rel="stylesheet"href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/connexion.css">
+</head>
+<body>
+     <div class="login-card">
+    <h2>Connexion</h2>
+    <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Mot de passe" required>
+        <button type="submit">Se connecter</button>
+    </form>
+    <a href="#" class="forgot-link">Rechercher mon mot de passe</a>
+     <a href="#" class="forgot-link">creer un compte</a>
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    // 🔹 Identifiants valides à modifier
+    const emailValide = "elisabeth@gmail.com";
+    const motDePasseValide = "237";
+
+    if (email === emailValide && password === motDePasseValide) {
+        window.location.href = "accueil.html"; // Redirection
+    } else {
+        alert("Email ou mot de passe incorrect !");
+    }
+});
+</script>
+ 
+</body>
+</html>

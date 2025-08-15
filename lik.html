@@ -1,0 +1,282 @@
+/* Correction du point-virgule manquant */
+.box {
+   flex: 1 1 200px;
+   background: #f0f0f0;
+   padding: 15px;
+   text-align: center;
+   box-sizing: border-box;
+   max-width: 300px;
+}
+
+/* Styles par défaut pour mobile (mobile first) */
+.ma-section {
+  height: auto; /* hauteur automatique pour éviter overflow */
+  width: 100%;
+   position: relative;
+   overflow: hidden; 
+}
+
+.lola {
+  width: 100%;
+  height: 15vh;
+  background-color: rgb(16, 16, 150);
+  margin-left: -2rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+
+}
+
+.lim {
+  height: 40px;
+  padding: 0 20px;
+  background-color: rgba(30, 97, 168, 0.6);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  animation: pulse 2s infinite;
+  margin-top: 1px
+  
+
+}
+
+.lom {
+  color: white;
+  font-size: 1.5rem;
+  margin-top: -2rem;
+}
+
+header {
+  width: 100%;
+  height:8vh;
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  box-sizing: border-box;
+  position: absolute;
+  
+}
+
+.logo {
+  width: 100px;
+  margin-right: 1rem;
+
+  margin-top: -4rem;
+  height: 25vh;
+  
+ 
+}
+
+header ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin-top:-5rem;
+  justify-content: center;
+  gap: 3rem;
+  
+}
+
+header ul li {
+  font-size: 1rem;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+header ul li a:hover {
+  color:blue;
+}
+
+.fam {
+  width: 100%;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.fam h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.fam p {
+  font-size: 1rem;
+  margin-top: 0;
+}
+
+.conteneur-divs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.box {
+  flex: 1 1 200px;
+  max-width: 300px;
+  background: #f0f0f0;
+  padding: 1rem;
+  box-shadow: 0 15px 20px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.box img {
+  width: 80%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.box h1 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.box p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Animation pulse inchangée */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Tablettes et plus larges */
+@media (min-width: 600px) {
+  .lom {
+    font-size: 2rem;
+  }
+
+  .box {
+    flex: 1 1 250px;
+    max-width: 250px;
+  }
+
+  .box img {
+    width: 70%;
+  }
+
+  .fam h1 {
+    font-size: 2.5rem;
+  }
+
+  .fam p {
+    font-size: 1.1rem;
+  }
+}
+
+/* Écrans larges */
+@media (min-width: 992px) {
+  .lola {
+    padding: 0 4rem;
+  }
+
+  .lim {
+    margin-left: 62rem; /* conserve ta mise en forme */
+  }
+
+  .lom {
+    font-size: 2.5rem;
+  }
+
+  .box {
+    flex: 1 1 220px;
+    max-width: 220px;
+  }
+
+  .box img {
+    width: 60%;
+  }
+}
+
+
+
+
+
+/* --- Footer --- */
+.site-footer {
+    background-color:rgb(16, 16, 150);
+    color: white;
+    padding: 2rem 1rem;
+    margin-top: 2rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: auto;
+    gap: 2rem;
+}
+
+.footer-left {
+    flex: 1 1 250px;
+}
+
+.footer-logo {
+    width: 80px;
+    margin-bottom: 1rem;
+}
+
+.footer-left p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.footer-right {
+    flex: 1 1 250px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-right, .footer-left {
+        flex: 1 1 100%;
+    }
+}
+
+   
+
+<li><a href="accueil.html">Accueil</a></li>
+	               <li><a href="inscription.html">Inscriptions</a></li>
+		             <li><a href="filière.html">Filières</a></li>
+                 <li><a href="paiement.html">Paiement</a></li>
+                 <li><a href="personnel.html">Personnel</a></li>
+                 <li><a href="presence.html">Presences</a></li>  
+                  

@@ -1,0 +1,106 @@
+            
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+             :root {
+            --tech-blue: #0078D7;
+            --tech-dark-blue: #004E8C;
+            --tech-orange: #FF8C00;
+            --tech-white: #FFFFFF;
+            --tech-light-gray: #F5F5F5;
+            --tech-dark-gray: #333;
+            --tech-green: #4CAF50;
+            --tech-purple: #9C27B0;
+            --tech-red: #F44336;
+        }
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+  /* --- Carte de connexion --- */
+  .login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    width: 320px;
+    animation: slideDown 0.8s ease-out;
+  }
+
+  /* Animation de la carte */
+  @keyframes slideDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+ /* Titre */
+  .login-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+  }
+
+  /* Champs */
+  .login-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+
+  /* Effet focus */
+  .login-card input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 8px rgba(79,172,254,0.4);
+  }
+
+  /* Bouton */
+  .login-card button {
+    width: 100%;
+    padding: 12px;
+    background: #4facfe;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+       transition: background 0.3s ease;
+  }
+
+  .login-card button:hover {
+    background: #00c6ff;
+  }
+
+  /* Lien mot de passe oublié */
+  .forgot-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #4facfe;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+  }
+
+  .forgot-link:hover {
+    color: #0077b6;
+  }
+
